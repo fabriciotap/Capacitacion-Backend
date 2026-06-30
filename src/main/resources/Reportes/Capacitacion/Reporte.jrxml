@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.3.final using JasperReports Library version 6.20.3-415f9428cffdb6805c6f85bbb29ebaf18813a2ab  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Reporte" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cfb0a7e7-69d4-479a-890f-7d85460d6689">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM capacitacion.persona]]>
+	</queryString>
+	<field name="id" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="cedula" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="cedula"/>
+		<property name="com.jaspersoft.studio.field.label" value="cedula"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="nombres" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombres"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombres"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="apellidos" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="apellidos"/>
+		<property name="com.jaspersoft.studio.field.label" value="apellidos"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="correo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="correo"/>
+		<property name="com.jaspersoft.studio.field.label" value="correo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="51" y="0" width="100" height="30" uuid="8d0d74b7-a14c-434c-834e-a30fc7dbfa6c">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="aeb03e62-ef86-4a84-8881-1812f3daf6be"/>
+				</reportElement>
+				<text><![CDATA[id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="185" y="0" width="100" height="30" uuid="c27bd674-e636-4119-b3e5-9aca72f37420">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e0a63122-47e1-4fcd-b873-1f89a1f62865"/>
+				</reportElement>
+				<text><![CDATA[cedula]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="508" y="0" width="100" height="30" uuid="421c2c94-f38b-4012-86ac-b012ce8880c0">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a0c68192-0588-4fb6-a862-513113779da5"/>
+				</reportElement>
+				<text><![CDATA[nombres]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="392" y="0" width="100" height="30" uuid="3343e328-8ff6-45ae-b281-563f795bf019">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2067e42c-e851-4b04-97b3-bb73e3b7dd39"/>
+				</reportElement>
+				<text><![CDATA[apellidos]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="51" y="44" width="100" height="30" uuid="5a48b3e1-4269-43b9-9f47-22fcb4abaa69">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="aeb03e62-ef86-4a84-8881-1812f3daf6be"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="185" y="61" width="100" height="30" uuid="45c3199e-b83c-4844-af79-88d31dd65105">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e0a63122-47e1-4fcd-b873-1f89a1f62865"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{cedula}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="508" y="51" width="100" height="30" uuid="182b105d-0090-4eae-b7f6-372db1313a96">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a0c68192-0588-4fb6-a862-513113779da5"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{nombres}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="392" y="60" width="100" height="30" uuid="04d12dd1-2071-45fb-96ee-811b0e8d6e36">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2067e42c-e851-4b04-97b3-bb73e3b7dd39"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{apellidos}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
